@@ -526,14 +526,14 @@ test = ["pytest"]
 
 [[package]]
 name = "sqlite-utils"
-version = "4.3"
+version = "4.4"
 description = "CLI tool and Python library for manipulating SQLite databases"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "sqlite_utils-4.3-py3-none-any.whl", hash = "sha256:19651da10642eb267809992cd315c0b9ba34fae40b59deb12ad98e34f23f6743"},
-    {file = "sqlite_utils-4.3.tar.gz", hash = "sha256:2a53f1d7942c5cc7d8cc4d1cc75007d348c9741e3f86aee757f2bc095c97c92c"},
+    {file = "sqlite_utils-4.4-py3-none-any.whl", hash = "sha256:aa789748a5dd8b6517f92e97d2aa609040d80f209bc32e1a7c3af8ecc247b0c5"},
+    {file = "sqlite_utils-4.4.tar.gz", hash = "sha256:4c62aae2e8d491080157172dbb3cb57988d7b547f3b1a8be4b72bb646af9c2fa"},
 ]
 
 [package.dependencies]
